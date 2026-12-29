@@ -71,4 +71,4 @@ python -m tests.test_security
 The main objective of AgentShield is to provide an additional security assessment layer for AI agents by identifying suspicious prompts and evaluating their risk before execution.
 
 ## Limitations
-The current detection engine uses heuristic pattern matching and rule-based techniques. It is developed as
+The current detection engine uses heuristic pattern matching and rule-based techniques. It is developed as a prototype for security assessment and demonstration purposes.
